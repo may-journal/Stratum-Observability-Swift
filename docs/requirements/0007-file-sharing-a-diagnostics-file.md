@@ -14,15 +14,15 @@ events published through the file plugin
 
 ## Requirements
 
-- 0007.1
-    - Given Developer uses the file plugin with my file
-        - When I publish an event
-            - Then the file holds one JSON line with its key
-- 0007.2
-    - Given Developer passes a private field
-        - When I publish that private field
-            - Then the file names the field without its value
-- 0007.3
-    - Given Developer sets a small size cap
-        - When I publish past the cap
-            - Then earlier lines move to one older file
+1. Writes one JSON line per event
+   1. GIVEN Developer uses the file plugin with my file
+      1. WHEN I publish an event
+         1. THEN the file holds one JSON line with its key
+2. Hides private values
+   1. GIVEN Developer passes a private field
+      1. WHEN I publish that private field
+         1. THEN the file names the field without its value
+3. Rotates at the size cap
+   1. GIVEN Developer sets a small size cap
+      1. WHEN I publish past the cap
+         1. THEN earlier lines move to one older file
