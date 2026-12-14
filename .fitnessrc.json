@@ -3,5 +3,8 @@
     "maxGrade": 15,
     "maxLix": 50
   },
-  "proseBudget": {}
+  "proseBudget": {},
+  "markdownAllowlist": {
+    "allow": ["CONTRIBUTING.md"]
+  }
 }
