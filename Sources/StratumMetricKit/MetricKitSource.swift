@@ -38,6 +38,7 @@ public final class MetricKitSource: NSObject, Sendable {
     }
 
     /// Asks MetricKit to deliver reports to this source from now on.
+    /// Keep the source for the app's lifetime, as a property of the app delegate or app.
     public func start() {
         MXMetricManager.shared.add(self)
     }

@@ -13,11 +13,11 @@ swift build
 swift test
 ```
 
-`swift test` runs one Swift Testing suite per [requirement doc](docs/requirements). Each test publishes from a button a person taps, as an app does. It then reads what the plugin received or the log holds.
+`swift test` runs one Swift Testing suite per [requirement doc](../docs/requirements). Each test publishes from a button a person taps, as an app does. It then reads what the plugin received or the log holds.
 
 ## Checks
 
-Two checks run on every pull request. The [Swift workflow](.github/workflows/swift.yml) runs `swift build` and `swift test` on a hosted macOS runner with Xcode 27. The org's Fitness suite lints the sources and the docs. Run Fitness locally through the shared hooks, as the [Fitness CI guide](https://github.com/may-journal/fitness-runner/blob/main/docs/ci.md) describes:
+Two checks run on every pull request. The [Swift workflow](workflows/swift.yml) runs `swift build` and `swift test` on a hosted macOS runner with Xcode 27. The org's Fitness suite lints the sources and the docs. Run Fitness locally through the shared hooks, as the [Fitness CI guide](https://github.com/may-journal/fitness-runner/blob/main/docs/ci.md) describes:
 
 ```sh
 git config --local core.hooksPath .fitness-hooks
