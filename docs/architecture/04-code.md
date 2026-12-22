@@ -143,7 +143,3 @@ Numbers on classes and letters on relationships match the callout table.
 | S   | `Recorder.only` holds the one `Level` it accepts, or nil. | `accepts` compares it with the event's level. |
 | T   | `FilePlugin` conforms to `Plugin`. | It is added like any other plugin. |
 | U   | The file plugin encodes one snapshot per line. | Sorted keys keep each line stable. |
-
-## Tests
-
-`swift test` runs `Tests/StratumRequirements`, one Swift Testing suite per requirement doc, nested in one serialized `Requirements` suite. A person's tap drives each publish through a one-button screen that `UITestingLibrary` draws and taps. The OSLog tests read the entries back from the unified log of the test process. The MetricKit tests replay reports saved in `Tests/StratumRequirements/Reports`, since the system delivers real ones only on a device, at most once a day.
